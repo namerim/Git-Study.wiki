@@ -70,8 +70,7 @@ $ git add [file]
 
 $ git diff --staged
 
-stage하였으나 아직 커밋하지 않은 파일과 가장 최근에 <br>
-커밋한 파일을 비교합니다.
+stage하였으나 아직 커밋하지 않은 파일과 가장 최근에 커밋한 파일을 비교합니다.
 
 $ git reset [file]
 
@@ -139,7 +138,8 @@ $ git mv [file-original] [file-renamed]
 *.log
 build/
 temp-*
-.gitignore이라는 텍스트 파일에 제외할 문자열 패턴을 지정하여 <br>
+
+.gitignore이라는 텍스트 파일에 제외할 문자열 패턴을 지정하여
 실수로 엉뚱한 파일이나 경로가 저장되지 않게 방지할 수 있습니다.
 
 $ git ls-files --others --ignored --exclude-standard
