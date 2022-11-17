@@ -12,7 +12,6 @@ windows.github.com
 mac.github.com
 
 <br>
-
 리눅스와 POSIX 운영체제를 위한 Git 배포 버전은 Git의 공식 <br>
 웹사이트인 Git SCM에서 확인하실 수 있습니다. <br>
 
@@ -22,6 +21,7 @@ git-scm.com
 <br>
 
 ## 환경 설정
+
 모든 로컬 저장소에 적용할 사용자 정보를 설정합니다.
 
 ```bash
@@ -86,9 +86,9 @@ stage한 내용을 커밋으로 영구히 저장합니다.
 
 ## 변경점을 묶어 관리하기
 
-```bash
 일련의 커밋에 이름을 붙이고 여러 변경점을 합칩니다.
 
+```bash
 $ git branch
 
 현재 저장소의 모든 로컬 브랜치를 보여줍니다.
@@ -114,9 +114,9 @@ $ git branch -d [branch-name]
 
 ## 파일 이름 바꾸기
 
-```bash
 버전 관리 중인 파일을 옮기거나 삭제합니다.
 
+```bash
 $ git rm [file]
 
 워킹 디렉토리에 있는 파일을 제거하고 삭제한 내역을 stage합니다.
@@ -133,9 +133,9 @@ $ git mv [file-original] [file-renamed]
 
 ## 특정 파일을 저장소에서 제외하기
 
-```bash
 임시 파일과 경로를 제외시킵니다.
 
+```bash
 *.log
 build/
 temp-*
@@ -151,9 +151,9 @@ $ git ls-files --others --ignored --exclude-standard
 
 ## 변경점 일부분을 저장하기
 
-```bash
 불완전한 변경 사항을 임시로 저장하거나 복원합니다.
 
+```bash
 $ git stash
 
 버전 관리 중인 모든 파일의 변경점을 임시로 저장합니다.
@@ -175,9 +175,9 @@ $ git stash drop
 
 ## 변경 기록 검토
 
-```bash
 프로젝트 내 파일의 변경 기록을 살펴보고 검토합니다.
 
+```bash
 $ git log
 
 현재 브랜치의 변경 기록을 보여줍니다.
@@ -198,9 +198,9 @@ $ git show [commit]
 
 ## 커밋 되돌리기
 
-```bash
 실수한 내용을 지우고 기록을 바꿉니다.
 
+```bash
 $ git reset [commit]
 
 현재 파일의 변경 사항은 그대로 두고 ‘[커밋]’ 이후의 모든 <br>
@@ -215,9 +215,9 @@ $ git reset --hard [commit]
 
 ## 변경점을 동기화하기
 
-```bash 
 원격 저장소(의 URL)을 등록하고 저장소 기록을 주고받습니다.
 
+```bash
 $ git fetch [remote]
 
 원격 저장소로부터 모든 기록을 받아옵니다.
