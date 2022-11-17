@@ -139,8 +139,7 @@ $ git mv [file-original] [file-renamed]
 build/
 temp-*
 
-.gitignore이라는 텍스트 파일에 제외할 문자열 패턴을 지정하여
-실수로 엉뚱한 파일이나 경로가 저장되지 않게 방지할 수 있습니다.
+.gitignore이라는 텍스트 파일에 제외할 문자열 패턴을 지정하여 실수로 엉뚱한 파일이나 경로가 저장되지 않게 방지할 수 있습니다.
 
 $ git ls-files --others --ignored --exclude-standard
 
