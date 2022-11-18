@@ -1,1 +1,1 @@
-# 🌹 Welcome to the Git-Study wiki! 🌹
+# 🌹 오픈소스소프트웨어 공부 🌹
